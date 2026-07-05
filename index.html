@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiwe - Explorez le Bénin autrement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Fiwe Logo" class="fiwe-logo">
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="dropdown-link">Accueil <span class="arrow">⌄</span></a></li>
+                    <li><a href="#agence" class="dropdown-link">Agence <span class="arrow">⌄</span></a></li>
+                    <li><a href="#destination" class="dropdown-link">Destination <span class="arrow">⌄</span></a></li>
+                    <li><a href="#activite">Activité</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="language-selector">
+                    <span class="language">FR <span class="arrow">⌄</span></span>
+                </div>
+                <button class="app-button btn btn-primary"><span>Application</span><span class="phone-icon"><img src="images/phone-icon.svg" alt="Icône téléphone"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="images/img1.png" alt="Background" class="hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Découvrir le Bénin autrement</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-accent">Explorez</span>
+                <span class="hero-title-muted">le Bénin</span><br>
+                <span class="hero-title-muted">autrement</span>
+            </h1>
+            <p class="hero-description">Vivez une expérience de tourisme authentique et immersif au cœur de la culture béninoise</p>
+            <div class="hero-actions">
+                <a href="#download" class="hero-btn btn btn-primary">
+                    Télécharger l'application
+                    <span class="hero-btn-icon"><img src="images/phone-icon.svg" alt="Icône téléphone"></span>
+                </a>
+                <a href="#destination" class="hero-btn btn">Explorer les destinations</a>
+            </div>
+            <div class="carousel-indicator" role="tablist" aria-label="Pagination du carrousel"></div>
+        </div>
+    </section>
+
+    <section class="destination-section" id="destination">
+        <div class="section-header">
+            <h2>Destination</h2>
+            <p>Des plages dorées aux palais royaux, explorez les sites les plus emblématiques du pays.</p>
+        </div>
+
+        <div class="destination-grid">
+            <article class="destination-card large-card reveal-on-scroll">
+                <div class="card-image card-image-one"></div>
+                <div class="card-overlay"></div>
+                <button class="favorite-btn btn" aria-label="Ajouter aux favoris">♡</button>
+                <div class="card-location">📍 Grand-Popo</div>
+                <div class="card-content">
+                    <h3>Ville des Cocotiers</h3>
+                    <p>Plages paradisiaques et villages de pêcheurs traditionnels le long de la côte atlantique.</p>
+                </div>
+            </article>
+
+            <div class="stacked-cards">
+                <article class="destination-card reveal-on-scroll">
+                    <div class="card-image card-image-two"></div>
+                    <div class="card-overlay"></div>
+                    <button class="favorite-btn btn" aria-label="Ajouter aux favoris">♡</button>
+                    <div class="card-location">📍 Abomey</div>
+                    <div class="card-content">
+                        <h3>Palais Royaux d'Abomey</h3>
+                        <p>Site historique majeur témoignant de la grandeur du royaume du Dahomey.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-on-scroll">
+                    <div class="card-image card-image-three"></div>
+                    <div class="card-overlay"></div>
+                    <button class="favorite-btn btn" aria-label="Ajouter aux favoris">♡</button>
+                    <div class="card-location">📍 Pendjari</div>
+                    <div class="card-content">
+                        <h3>Parc de la Pendjari</h3>
+                        <p>L'un des derniers refuges de la faune sauvage d'Afrique de l'Ouest.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="section-cta">
+            <button class="arrow-btn btn" aria-label="Voir plus de destinations">→</button>
+        </div>
+    </section>
+
+    <section class="experiences-section">
+        <div class="section-header experiences-header">
+            <h2>EXPÉRIENCES</h2>
+            <p>Du culturel à l'aventure, trouvez l'expérience qui vous correspond.</p>
+        </div>
+
+        <div class="experiences-visual">
+            <img src="images/img6.png" alt="Carte des expériences au Bénin" class="experiences-map-image" />
+        </div>
+    </section>
+
+    <section class="events-section">
+        <div class="events-header">
+            <div>
+                <h2>Évènements</h2>
+                <p>Festivals, célébrations et événements culturels à ne pas manquer.</p>
+            </div>
+            <button class="events-scroll-btn btn" aria-label="Faire défiler vers la droite">→</button>
+        </div>
+
+        <div class="events-carousel-wrapper">
+            <div class="events-carousel-track" id="eventsCarousel">
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-1.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-2.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-3.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-4.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-5.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-1.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-2.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-3.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-4.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+                <article class="event-card reveal-on-scroll">
+                    <img src="/images/event-5.png" alt="Événement" class="event-image">
+                    <h3>Lorem ipsum dolor amet, consectetur.</h3>
+                    <p>Nunc ipsum dolor amet, consectetur.</p>
+                    <a href="#" class="event-link" aria-label="Voir plus">↗</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive-map-section">
+        <div class="interactive-map-copy">
+            <h2>Carte interactif</h2>
+            <p>Explorez les points d'intérêt autour de vous et planifiez votre prochaine aventure au Bénin.</p>
+            <div class="map-feature-list">
+                <div class="map-feature-item">
+                    <span class="map-feature-icon">📍</span>
+                    <div>
+                        <h3>Navigation temps réel</h3>
+                        <p>Localisez-vous et trouvez les points d'intérêt autour de vous.</p>
+                    </div>
+                </div>
+                <div class="map-feature-item">
+                    <span class="map-feature-icon">⚙️</span>
+                    <div>
+                        <h3>Filtres intelligents</h3>
+                        <p>Filtrez par type, distance, thème ou activité.</p>
+                    </div>
+                </div>
+                <div class="map-feature-item">
+                    <span class="map-feature-icon">🗺️</span>
+                    <div>
+                        <h3>Vues multiples</h3>
+                        <p>Basculez entre carte, satellite et vue terrain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-panel">
+            <div id="map"></div>
+            <div class="map-floating-card">
+                <div>
+                    <strong>25+ lieux</strong>
+                    <p>À découvrir près de vous</p>
+                </div>
+                <button class="map-floating-btn btn btn-primary">Explorer →</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+        <div class="faq-header">
+            <h2>FAQ</h2>
+            <p>Tout ce que vous devez savoir sur l'application FIWÈ.</p>
+        </div>
+
+        <div class="faq-accordion">
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>L'application FIWÈ est-elle gratuite ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Puis-je utiliser l'application sans connexion internet ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Comment trouver une destination près de moi ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Est-ce que je peux réserver des activités depuis FIWÈ ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Comment ajouter une activité à mes favoris ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+
+            <article class="faq-item reveal-on-scroll">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>L'application propose-t-elle des itinéraires ?</span>
+                    <span class="faq-chevron">˅</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="cta-section" aria-label="Télécharger FIWÈ">
+        <div class="cta-badge">Bientôt disponible</div>
+        <h2>Téléchargez FIWÈ et<br>commencez l'aventure</h2>
+        <p>Votre guide de voyage du Bénin dans votre poche.<br>Gratuit sur iOS et Android.</p>
+        <div class="cta-buttons">
+            <a href="#" class="store-btn btn btn-primary">
+                <span class="store-icon"></span>
+                <span class="store-text">
+                    <small>Télécharger sur</small>
+                    <strong>App Store</strong>
+                </span>
+            </a>
+            <a href="#" class="store-btn btn btn-primary">
+                <span class="store-icon">▶</span>
+                <span class="store-text">
+                    <small>Disponible sur</small>
+                    <strong>Google Play</strong>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-column footer-brand">
+                <h3>FIWÈ</h3>
+                <p>Votre guide ultime pour découvrir les trésors cachés du Bénin. Explorez, planifiez, vivez l'aventure.</p>
+                <div class="social-links" aria-label="Réseaux sociaux">
+                    <a href="#" class="btn" aria-label="Instagram">📷</a>
+                    <a href="#" class="btn" aria-label="Facebook">f</a>
+                    <a href="#" class="btn" aria-label="Twitter">𝕏</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explorer</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#agence">Agence</a></li>
+                    <li><a href="#destination">Destination</a></li>
+                    <li><a href="#actualite">Actualité</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#aide">Aide</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#mentions">Mentions légales</a></li>
+                    <li><a href="#confidentialite">Politique de confidentialité</a></li>
+                    <li><a href="#cgu">CGU</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2025 FIWÈ. Tous droits réservés.</span>
+            <a href="mailto:contact@fiwe.bj">✉ contact@fiwe.bj</a>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Retour en haut de la page">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
